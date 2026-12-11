@@ -152,13 +152,13 @@ st.markdown(
         padding-right: {PAD_SIDE};
         max-width: 100%;
     }}
-    @media (prefers-color-scheme: dark) {
-        .hva-logo { filter: invert(1) brightness(1.15); }
-    }
+    @media (prefers-color-scheme: dark) {{
+        .hva-logo {{ filter: invert(1) brightness(1.15); }}
+    }}
     [data-theme="dark"] .hva-logo,
-    .stApp[data-theme="dark"] .hva-logo {
+    .stApp[data-theme="dark"] .hva-logo {{
         filter: invert(1) brightness(1.15);
-    }
+    }}
     .grq-brand-header {{
         display: flex;
         align-items: center;
